@@ -46,7 +46,3 @@ This project checks a message the way a careful person would. It reads the text,
 ## Licence
 
 This project is released under the [MIT License](LICENSE). Datasets used in the project keep their own licences.
-
-## Disclaimer
-
-This project is for academic and research use. It gives a probability, not a guarantee. If you receive a suspicious message, do not click the link or share an OTP, and report it to your bank or the [national cyber crime portal](https://cybercrime.gov.in).
